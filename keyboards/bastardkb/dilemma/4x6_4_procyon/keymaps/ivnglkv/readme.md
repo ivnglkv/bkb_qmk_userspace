@@ -43,5 +43,5 @@ Use the `SNIPING_MODE` keycode to enable sniping mode on hold. Use the `SNIPING_
 Change the value of `DILEMMA_AUTO_SNIPING_ON_LAYER` to automatically enable sniping mode on layer change. By default, sniping mode is enabled on the pointer layer:
 
 ```c
-#define DILEMMA_AUTO_SNIPING_ON_LAYER LAYER_POINTER
+#define DILEMMA_AUTO_SNIPING_ON_LAYER LAYER_MOUSE
 ```
